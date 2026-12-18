@@ -1,0 +1,6 @@
+{
+  "name": "CrewForm Studio — Human Industry Mascots",
+  "description": "Ten stylized 3D human mascots (five male, five female) representing construction, office work, hospitality, skilled trades, and field services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
